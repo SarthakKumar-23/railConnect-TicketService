@@ -1,0 +1,82 @@
+# [RailConnect-Service]
+
+**Description:** This is our Railway service smart contract which have `TrainTkt::addTrain()` function to add Train on route which we decided in `TrainTkt::bookTicket()` function and if user or passenger change their mind to cancel their tickets then cancel with `TrainTkt::cancelTicket()` function but not get full refund, we only take 10% of their amount remaining 90 goes to them.
+
+**Features**
+- Events for future we decide to make frontend.
+- structures
+- mappings
+- we check some conditions with our custom errors to avoid unauthorize person calls, avoid breaking states and more
+
+**Tools**
+- Solidity
+- Foundry (forge, anvil)
+
+<hr>
+
+## Foundry
+
+**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+
+Foundry consists of:
+
+- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
+- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
+- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
+- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+
+## Documentation
+
+https://book.getfoundry.sh/
+
+## Usage
+
+### Build
+
+```shell
+$ forge build
+```
+
+### Test
+
+```shell
+$ forge test
+```
+
+### Format
+
+```shell
+$ forge fmt
+```
+
+### Gas Snapshots
+
+```shell
+$ forge snapshot
+```
+
+### Anvil
+
+```shell
+$ anvil
+```
+
+### Deploy
+
+```shell
+$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
+```
+
+### Cast
+
+```shell
+$ cast <subcommand>
+```
+
+### Help
+
+```shell
+$ forge --help
+$ anvil --help
+$ cast --help
+```
