@@ -27,6 +27,23 @@
 
 ![Diagram of RailService Structure](./images/Untitled-2026-05-03-1032.png)
 
+== Return ==
+0: contract TrainTkt 0x4a91768aCBD96A7628ad0CA616F22B7462A4FFB7
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 11155111
+
+Estimated gas price: 0.001000042 gwei
+
+Estimated total gas used for script: 2059371
+
+Estimated amount required: 0.000002059457493582 ETH
+
+==========================
+
 ### Test
 
 ```shell
