@@ -162,6 +162,11 @@ contract TrainTkt {
             revert RefundTimeOver();
         }
 
+        // this is a redundant and unreachable and extra gas with extra bytecode
+        // if (block.timestamp >= ticket.arrivalTime){
+        //     revert RefundTimeOver();
+        // }
+
         trains[ticket.trainId].bookedSeats--;
         uint256 refundAmount = (ticket.price * 90) / 100;
 

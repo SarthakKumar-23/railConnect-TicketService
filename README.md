@@ -14,28 +14,18 @@
 
 <hr>
 
-## Foundry
+# [Unit Tests: 3 | Fuzz Tests: 3 | Invariant Tests: 7]
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+**Description:** first we understand our `TrainTkt.sol` behaviour as we expect by running unit tests then we think that our contract states break or safe for this we will run Invariant Tests to avoid misleading behaviour, avoid breaking states and at last we run multiple iterations with fuzz tests for check if multiple passengers book ticket at same time and cancel their ticket at same time even though our contract behave properly.
 
-Foundry consists of:
+**forge-GasReport**
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+1. testAddTrain() (gas: 112210)
+2. testOwnerCannotAddDuplicateTrain() (gas: 111054)
+3. testUserCanBookTicket() (gas: 543749)
+4. testUserCanCancelTicket() (gas: 496456)
 
-## Documentation
-
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
+![Diagram of RailService Structure](./images/Untitled-2026-05-03-1032.png)
 
 ### Test
 
@@ -65,18 +55,4 @@ $ anvil
 
 ```shell
 $ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
 ```
